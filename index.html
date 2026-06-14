@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="gallery-app">
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Creative Showcase</p>
+        <h1>Responsive Image Gallery</h1>
+        <p>Browse categories, open images in a lightbox, and navigate with smooth transitions.</p>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="filter-group" role="tablist" aria-label="Image categories">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="cities">Cities</button>
+        <button class="filter-btn" data-filter="people">People</button>
+      </div>
+      <div class="status">Click any image to open the lightbox.</div>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <article class="photo-card" data-category="nature" data-index="0">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Foggy forest landscape" />
+        <div class="photo-overlay">
+          <h2>Foggy Forest</h2>
+          <p>Nature</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="cities" data-index="1">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=900&q=80" alt="Urban street at dusk" />
+        <div class="photo-overlay">
+          <h2>City Lights</h2>
+          <p>Cities</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="people" data-index="2">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80" alt="Portrait of a person" />
+        <div class="photo-overlay">
+          <h2>Quiet Moment</h2>
+          <p>People</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="nature" data-index="3">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Mountain lake reflection" />
+        <div class="photo-overlay">
+          <h2>Lake Reflection</h2>
+          <p>Nature</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="cities" data-index="4">
+        <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=900&q=80" alt="Modern aerial cityscape" />
+        <div class="photo-overlay">
+          <h2>Skyline View</h2>
+          <p>Cities</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="people" data-index="5">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=80&amp;ixid=MnwxMjA3fDB8MHxzZWFyY2h8Mzh8fHBlb3BsZXxlbnwwfHwwfHw%3D" alt="Smiling person portrait" />
+        <div class="photo-overlay">
+          <h2>Joyful Portrait</h2>
+          <p>People</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="nature" data-index="6">
+        <img src="https://images.unsplash.com/photo-1439396087961-98bc12c21176?auto=format&fit=crop&w=900&q=80" alt="Close-up of flower petals" />
+        <div class="photo-overlay">
+          <h2>Spring Bloom</h2>
+          <p>Nature</p>
+        </div>
+      </article>
+
+      <article class="photo-card" data-category="cities" data-index="7">
+        <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?auto=format&fit=crop&w=900&q=80" alt="Historic city street" />
+        <div class="photo-overlay">
+          <h2>Street Scene</h2>
+          <p>Cities</p>
+        </div>
+      </article>
+    </section>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-content" role="dialog" aria-modal="true" aria-label="Image preview">
+        <button class="lightbox-close" id="closeBtn" aria-label="Close lightbox">×</button>
+        <img src="" alt="" id="lightboxImage" />
+        <div class="lightbox-caption">
+          <h2 id="lightboxTitle">Title</h2>
+          <p id="lightboxCategory">Category</p>
+        </div>
+        <div class="lightbox-actions">
+          <button class="nav-btn" id="prevBtn" aria-label="Previous image">Prev</button>
+          <button class="nav-btn" id="nextBtn" aria-label="Next image">Next</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
